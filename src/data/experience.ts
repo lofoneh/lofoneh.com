@@ -23,6 +23,8 @@ export interface EducationEntry {
   degree: string;
   start: string;
   end: string;
+  /** Shown after the years, e.g. 'in progress'. */
+  note?: string;
 }
 
 export interface Certification {
@@ -85,6 +87,14 @@ export const skills: SkillCategory[] = [
 ];
 
 export const education: EducationEntry[] = [
+  {
+    institution: 'University of Ghana',
+    location: 'Accra, Ghana',
+    degree: 'MSc Artificial Intelligence and Machine Learning',
+    start: 'Nov 2026',
+    end: 'Aug 2027',
+    note: 'in progress',
+  },
   {
     institution: 'Kwame Nkrumah University of Science and Technology (KNUST)',
     location: 'Kumasi, Ghana',
