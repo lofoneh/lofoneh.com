@@ -36,10 +36,10 @@ export const projects: Project[] = [
     links: { live: 'https://win-admin-alpha.vercel.app' },
   },
   {
-    slug: 'iac-studio',
-    title: 'IaC Studio',
+    slug: 'silken',
+    title: 'Silken',
     oneLiner:
-      'Turns a cloud architecture drawn on a canvas into Terraform for AWS, GCP, Azure or DigitalOcean, with plan and apply run in background workers.',
+      'Design cloud infrastructure from building blocks, weigh the options, and deploy it with OpenTofu. Self-hosted, and it hands over the code and state when you want to run it yourself.',
     meta: 'private',
     links: {},
   },
