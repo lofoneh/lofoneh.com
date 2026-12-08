@@ -39,8 +39,8 @@ export const projects: Project[] = [
     slug: 'silken',
     title: 'Silken',
     oneLiner:
-      'Design cloud infrastructure from building blocks, weigh the options, and deploy it with OpenTofu. Self-hosted, and it hands over the code and state when you want to run it yourself.',
-    meta: 'private',
+      'Design cloud infrastructure from building blocks, weigh the options, and deploy it with OpenTofu: AWS first, multi-cloud as the goal. Self-hosted, with a hand-over of the code and state.',
+    meta: 'in development · private',
     links: {},
   },
 ];
